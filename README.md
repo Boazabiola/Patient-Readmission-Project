@@ -1,3 +1,5 @@
+<img width="980" height="450" alt="Screenshot 2026-12-07 063151" src="https://github.com/user-attachments/assets/a5fc104b-0a08-4b90-940b-9bb6bbf0596a" />
+
 This dashboard analyses 5,000 patient records to show readmission risk and treatment costs across different patient groups, departments and regions. Here are the key findings and what they mean for patient care and resource planning. The KPI includes;
 Total patients: 5,000
 Total treatment cost: NGN 274,577,359
